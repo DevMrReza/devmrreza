@@ -84,28 +84,30 @@
 
 ## 📊 GitHub Statistics
 
-<div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=DevMrReza&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true" alt="DevMrReza's GitHub statistics">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevMrReza&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages">
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=DevMrReza&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true" height="180" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevMrReza&layout=compact&theme=github_dark&hide_border=true" height="180" alt="Most Used Languages" />
+</p>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=DevMrReza&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=DevMrReza&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
 ---
 
 ## 🏆 GitHub Profile Trophies
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=DevMrReza&theme=darkhub&no-frame=true&no-bg=true&margin-w=4" alt="GitHub profile trophies">
-</div>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=DevMrReza&theme=darkhub&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Profile Trophies" />
+</p>
+
+---
 
 ## 📈 Contribution Activity
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DevMrReza&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph">
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DevMrReza&theme=github-compact&hide_border=true" alt="Contribution Activity Graph" />
+</p>
 
 ## 👁️ Profile Views
 
