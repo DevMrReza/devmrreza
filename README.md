@@ -93,20 +93,6 @@
 
 ---
 
-## 🏆 GitHub Profile Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=DevMrReza&theme=darkhub&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Profile Trophies" />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DevMrReza&theme=github-compact&hide_border=true" alt="Contribution Activity Graph" />
-</p>
-
 ## 👁️ Profile Views
 
 <div align="center">
